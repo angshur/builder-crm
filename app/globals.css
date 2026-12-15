@@ -1,0 +1,228 @@
+:root {
+  --ink: #1b1c1a;
+  --mute: #62645e;
+  --line: #dcd8cd;
+  --paper: #f6f4ee;
+  --card: #fffdf8;
+  --blue: #2448c8;
+  --red: #a63d2f;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    17px / 1.6 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 56px 22px 80px;
+}
+h1 {
+  font:
+    600 clamp(36px, 6vw, 58px) / 1.08 Georgia,
+    serif;
+  margin: 10px 0 18px;
+  letter-spacing: -0.01em;
+}
+h2 {
+  font:
+    600 28px / 1.25 Georgia,
+    serif;
+  margin: 0 0 8px;
+}
+h3 {
+  font-size: 17px;
+  margin: 0 0 4px;
+}
+section {
+  margin-top: 72px;
+}
+.kicker {
+  font:
+    700 12px ui-monospace,
+    Menlo,
+    monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin: 0;
+}
+.lede {
+  font-size: 20px;
+  color: #3a3b37;
+  max-width: 720px;
+}
+.sub {
+  color: var(--mute);
+  margin: 0 0 18px;
+}
+.cta,
+button {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font: 600 16px inherit;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+}
+.flow {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.flow li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 14.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.flow li b {
+  font-size: 17px;
+}
+.flow .n {
+  font:
+    700 12px ui-monospace,
+    Menlo,
+    monospace;
+  color: var(--blue);
+}
+.flow li.gap {
+  border: 2px solid var(--red);
+  background: #fbefec;
+}
+.flow li.gap .n {
+  color: var(--red);
+}
+.how {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.how div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+}
+.how p {
+  margin: 0;
+  color: var(--mute);
+  font-size: 15.5px;
+}
+.who li {
+  margin: 6px 0;
+}
+.join {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 28px;
+}
+.form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+.form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.form input[type="email"],
+.form input[name="building"] {
+  font: inherit;
+  font-weight: 400;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+legend {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+.form label.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 400;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.opt {
+  font-weight: 400;
+  color: var(--mute);
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+}
+.err {
+  color: var(--red);
+  margin: 0;
+}
+.fine {
+  font-size: 13.5px;
+  color: var(--mute);
+  margin: 0;
+}
+.done .big {
+  font:
+    600 24px Georgia,
+    serif;
+  margin: 0 0 8px;
+}
+footer {
+  margin-top: 56px;
+  color: var(--mute);
+  font-size: 14.5px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+@media (max-width: 760px) {
+  .flow {
+    grid-template-columns: 1fr;
+  }
+  .how {
+    grid-template-columns: 1fr;
+  }
+}

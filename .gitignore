@@ -1,0 +1,17 @@
+node_modules
+.next
+.data
+.env
+.env.local
+.vercel
+*.log
+.DS_Store
+
+# Local planning notes (not public)
+spec.md
+core.md
+decisions.md
+progress.md
+current-task.md
+needs-you.md
+*.tsbuildinfo
